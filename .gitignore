@@ -49,3 +49,7 @@ linux/Runner/GoogleService-Info.plist
 **/*.service-account.json
 **/*.credentials.json
 *.env
+
+# Android heap dumps
+*.hprof
+
