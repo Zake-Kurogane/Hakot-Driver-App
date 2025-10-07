@@ -7,6 +7,9 @@
 build/
 .pub-cache/
 .pub/
+*.apk
+*.aab
+*.keystore
 **/GeneratedPluginRegistrant.*
 
 # Android
