@@ -57,3 +57,7 @@ linux/Runner/GoogleService-Info.plist
 # Android heap dumps
 *.hprof
 
+
+# Android heap dumps
+*.hprof
+
