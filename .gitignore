@@ -1,43 +1,51 @@
-# Flutter/Dart
+﻿# --- Misc / OS ---
+*.log
+*.swp
+*.tmp
+.DS_Store
+
+# --- IDEs ---
+.idea/
+*.iml
+#.vscode/    # uncomment if you want VS Code settings ignored
+
+# --- Flutter / Dart ---
+/build/
+/.android/
+/.ios/
 .dart_tool/
-.packages
 .flutter-plugins
 .flutter-plugins-dependencies
-.melos_tool/
-build/
-.pub-cache/
 .pub/
+.pub-cache/
+**/ios/Flutter/.last_build_id
+
+# --- Symbolication / Obfuscation ---
+app.*.symbols
+app.*.map.json
+
+# --- Android build outputs ---
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# --- Large binaries you shouldn’t commit ---
 *.apk
 *.aab
 *.keystore
-**/GeneratedPluginRegistrant.*
-
-# Android
-android/.gradle/
-android/.idea/
-android/local.properties
-android/app/build/
-
-# iOS/macOS
-ios/Flutter/.last_build_id
-ios/Pods/
-macos/Flutter/ephemeral/
-macos/Pods/
-
-# IDE
-*.iml
-.idea/
-.vscode/
-
-# Logs / state
-*.log
-*.lock
-
-# Binaries / archives (use Git LFS if you need to keep them)
-*.apk
-*.aab
 *.ipa
-*.exe
 *.zip
-*.tar
-*.tar.gz
+*.mp4
+*.mov
+
+# --- Firebase platform configs (optional to ignore) ---
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
+windows/Runner/GoogleService-Info.plist
+linux/Runner/GoogleService-Info.plist
+
+# --- REAL secrets (must ignore) ---
+**/*.service-account.json
+**/*.credentials.json
+*.env
